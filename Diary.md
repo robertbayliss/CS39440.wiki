@@ -1,0 +1,1 @@
+These pages will contain diary entries to assist with the final report and help me to track my progress towards completion. From now on the these will be created at least once per a week, but depending on progress may be more frequent. 
