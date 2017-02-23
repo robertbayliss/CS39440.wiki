@@ -14,9 +14,19 @@ As this diary as been started nearly 3 weeks into the project I will outline the
 * Build Feature list
 * Started Gantt chart
 
-### Task for the week
+### Task for this week
 1. Complete Gantt chart
 2. Setup eclipse/android environment
 3. Create storyboard for users interaction with application
 
+## 23-02-17
+### Tasks Completed this week
+* Complete Gantt chart
+* Setup eclipse/android environment
+* Create storyboard for users interaction with application
+* Attempted to get GitHub and eclipse working together
 
+### Task for the week
+1. Finish integrating GitHub and Eclipse 
+2. Setup project in the IDE
+3. Build menu and placeholder activities for each page/tab within the app
