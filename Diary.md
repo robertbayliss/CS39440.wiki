@@ -30,3 +30,14 @@ As this diary as been started nearly 3 weeks into the project I will outline the
 1. Finish integrating GitHub and Eclipse 
 2. Setup project in the IDE
 3. Build menu and placeholder activities for each page/tab within the app
+
+## 02-03-17
+### Tasks Completed this week
+* Finish integrating GitHub and Eclipse 
+* Setup project in the IDE
+* Build menu and placeholder activities for each page/tab within the app
+
+### Task for the week
+1. Develop a way to display sudokus 
+2. Write the code/algorithm to solve them
+3. Create poster as part of the professional issues module
