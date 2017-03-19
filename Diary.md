@@ -41,3 +41,19 @@ As this diary as been started nearly 3 weeks into the project I will outline the
 1. Develop a way to display sudokus 
 2. Write the code/algorithm to solve them
 3. Create poster as part of the professional issues module
+
+## 19-03-17
+### Note on delay to update
+Due to a system failure on my computer (motherboard death) development has been held back a week or so. This issue required purchasing a new motherboard / processor / RAM as such took some time to resolve. Luckily 
+
+### Tasks Completed since last update
+* Developed a display for the sudokus
+* Algorithm implemented to solve basic sudokus
+* Poster Completed
+* Documentation written on FDD for final submission
+* Began preparation for Mid-Project demonstration  
+
+### Task for the week
+1. Finish preparation for Mid-Project demonstration
+2. Link display and solution so that when user clicks solve it displays 
+3. Develop feature to create sudokus - rather than using the inbuilt hard-coded/test examples 
